@@ -1,0 +1,4 @@
+interface:
+  display_name: "SIGGRAPH Paper Writing"
+  short_description: "Plan, draft, and audit SIGGRAPH papers"
+  default_prompt: "Use $siggraph-paper-writing to turn my research into a clear, evidence-backed SIGGRAPH paper."
